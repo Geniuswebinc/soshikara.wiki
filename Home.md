@@ -1,19 +1,3 @@
 # ファイルの取り扱い
-soshikara
- ∟assets
-  ∟css
-   ∟common.css
-   ∟(ページ名).css
 
-
-
-
-
-Documents | work | git | soshikara |       assets       | css | common.css<br>
-                                                              | （それぞれのページ名）.css<br>
-                                                        | img | common              | （画像ファイル）<br>
-                                                              | （それぞれのページ名）    | （画像ファイル）<br>
-                                                        | js  | common.js<br>
-                                                              | （それぞれのページ名）.js<br>
-                                   | （それぞれのフォルダ名）　　　| index.php<br>
-                                   
+![](https://drive.google.com/drive/folders/1W82keH1jMxjd3WD6DIC583g0kaRSqw6h)
